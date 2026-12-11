@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Great BTC</title>
+<meta name="description" content="Great BTC (Obaroene Great): Nigerian graphic designer, creative entrepreneur and student. Logos, branding, flyers, invitations and social media design by O.G GRAPHICS, open 24/7.">
+<meta property="og:title" content="Great BTC | O.G GRAPHICS">
+<meta property="og:description" content="Creative Mind. Bold Vision. Lasting Impact.">
+<meta property="og:image" content="logo.png">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: sticky brand bar, split hero with emblem, then ruled sections on a deep emerald ground with gold detail */
+:root{
+  --bg:#04140f;
+  --surface:#082219;
+  --surface-2:#0c3024;
+  --emerald:#1f9d6e;
+  --line:rgba(214,176,74,.24);
+  --gold:#d6b04a;
+  --gold-bright:#ecd28a;
+  --ink:#f3f1ea;
+  --mute:#a3bbb0;
+  --head-bg:#04140f;
+  --display:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+img{max-width:100%}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.65;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--head-bg);z-index:30}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.eyebrow{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:700}
+:focus-visible{outline:2px solid var(--gold-bright);outline-offset:3px}
+
+/* header */
+header.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--head-bg);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.35rem;letter-spacing:.04em}
+.brand img{width:44px;height:44px;flex:none;object-fit:contain}
+nav ul{display:flex;gap:1.6rem;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;font-size:.86rem;font-weight:600;color:var(--mute);letter-spacing:.04em}
+nav a:hover{color:var(--gold-bright)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--gold-bright);font:600 .8rem var(--body);letter-spacing:.12em;text-transform:uppercase;padding:.55rem .9rem;border-radius:3px;cursor:pointer}
+
+/* hero */
+.hero{background:
+  radial-gradient(ellipse 60% 70% at 85% 30%,rgba(31,157,110,.34),transparent 70%),
+  radial-gradient(ellipse 50% 60% at 0% 100%,rgba(214,176,74,.12),transparent 70%),
+  var(--bg);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:3rem;align-items:center;padding-block:4.5rem 5rem}
+.open{display:inline-flex;align-items:center;gap:.55rem;border:1px solid var(--line);padding:.4rem .85rem;border-radius:99px;font-size:.74rem;font-weight:700;letter-spacing:.16em;color:var(--gold-bright)}
+.open i{width:7px;height:7px;border-radius:50%;background:var(--emerald);box-shadow:0 0 0 4px rgba(31,157,110,.25)}
+.hero h1{font-size:clamp(3.4rem,10vw,6.6rem);letter-spacing:.01em;margin:1.4rem 0 .5rem;color:var(--ink)}
+.hero h1 span{color:var(--gold)}
+.hero .tag{font-family:var(--display);font-style:italic;font-weight:500;font-size:clamp(1.3rem,3.2vw,1.9rem);color:var(--gold-bright)}
+.hero .roles{margin-top:1.1rem;color:var(--mute);font-weight:500;letter-spacing:.06em;font-size:.95rem}
+.hero .lede{margin-top:1.4rem;max-width:34rem;color:var(--ink);opacity:.9}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.btn{display:inline-block;text-decoration:none;font:700 .88rem var(--body);letter-spacing:.08em;text-transform:uppercase;padding:.95rem 1.5rem;border-radius:3px;border:1px solid var(--gold);cursor:pointer}
+.btn.fill{background:var(--gold);color:#0a1a13}
+.btn.fill:hover{background:var(--gold-bright)}
+.btn.line{background:transparent;color:var(--gold-bright)}
+.btn.line:hover{background:rgba(214,176,74,.1)}
+.emblem{justify-self:center;width:100%;max-width:380px}
+.emblem img{width:100%;height:auto;display:block}
+.v3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.thumb.real{display:block;background:#fff}
+.thumb.real img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb.real.contain img{object-fit:contain}
+.thumb.real.contain.light{background:#fff}
+.thumb.real.contain:not(.light){background:var(--surface-2)}
+.fit{justify-self:start;margin-top:.4rem;padding:.7rem 1.1rem;font-size:.8rem}
+.socials{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.4rem}
+.socials a,.socials span{border:1px solid var(--line);padding:.55rem .9rem;border-radius:99px;font-size:.86rem;text-decoration:none;background:var(--surface);overflow-wrap:anywhere}
+.socials a:hover{background:var(--surface-2)}
+.btnrow{display:flex;flex-wrap:wrap;gap:.8rem}
+.chat-float{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:25;display:flex;align-items:center;gap:.6rem;background:var(--gold);color:#0a1a13;text-decoration:none;font:700 .85rem var(--body);letter-spacing:.04em;padding:.85rem 1.15rem;border-radius:99px;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.chat-float:hover{background:var(--gold-bright)}
+.chat-float svg{width:24px;height:24px;flex:none}
+@media (max-width:540px){.chat-float{padding:.9rem}.chat-float span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+.btnrow .btn{flex:1 1 11rem;text-align:center}
+
+/* sections */
+section{padding-block:5rem;border-bottom:1px solid var(--line)}
+.head{display:grid;gap:.7rem;margin-bottom:2.6rem;max-width:40rem}
+.head h2{font-size:clamp(2.2rem,5vw,3.4rem)}
+.head p{color:var(--mute)}
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:3rem}
+.about p+p{margin-top:1.1rem}
+.about .quote{font-family:var(--display);font-style:italic;font-size:1.7rem;line-height:1.25;color:var(--gold-bright);border-left:2px solid var(--gold);padding-left:1.2rem;margin-top:1.8rem}
+.facts{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);align-self:start}
+.facts div{background:var(--surface);padding:1.1rem 1.3rem}
+.facts dt{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.facts dd{margin:.25rem 0 0}
+.facts{margin:0}
+
+.grid{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cell{background:var(--surface);padding:1.7rem 1.5rem;min-width:0}
+.cell:hover{background:var(--surface-2)}
+.cell h3{font-size:1.5rem;margin-bottom:.5rem}
+.cell p{color:var(--mute);font-size:.95rem}
+.cell .mk{display:block;width:26px;height:2px;background:var(--gold);margin-bottom:1.1rem}
+
+/* portfolio */
+.work{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem}
+.tile{min-width:0}
+.thumb{aspect-ratio:4/5;background:linear-gradient(160deg,var(--surface-2),#05190f);border:1px solid var(--line);position:relative;overflow:hidden;display:grid;place-items:center}
+.thumb svg{width:70%;height:auto;display:block}
+.tile h3{font-size:1.3rem;margin-top:.8rem}
+.tile span{font-size:.82rem;color:var(--mute)}
+.note{margin-top:1.6rem;color:var(--mute);font-size:.88rem}
+
+/* ventures */
+.venture{display:grid;gap:1rem}
+.venture .kicker{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.venture h3{font-size:2rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chips li{list-style:none;border:1px solid var(--line);padding:.35rem .8rem;font-size:.84rem;color:var(--ink);border-radius:99px}
+ul.chips{margin:0;padding:0}
+.edu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3rem}
+.edu dl{margin:0;display:grid;gap:1rem}
+.edu dt{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.edu dd{margin:.15rem 0 0}
+
+/* contact */
+form{display:grid;gap:1rem}
+label{display:grid;gap:.4rem;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
+input,select,textarea{font:500 1rem var(--body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:.85rem 1rem;width:100%;min-width:0}
+textarea{min-height:130px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold-bright);outline-offset:1px}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:3rem}
+.links{display:grid;gap:.8rem;margin-top:1.6rem}
+.links a,.links p{border:1px solid var(--line);padding:1rem 1.2rem;text-decoration:none;background:var(--surface);overflow-wrap:anywhere}
+.links a:hover{background:var(--surface-2)}
+.status{min-height:1.4rem;color:var(--gold-bright);font-size:.9rem}
+footer{padding-block:2.4rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-between;color:var(--mute);font-size:.85rem}
+
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:3rem 3.5rem}
+  .emblem{max-width:260px;order:-1;justify-self:start}
+  .about,.edu,.contact{grid-template-columns:minmax(0,1fr);gap:2rem}
+  .g3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .v3{grid-template-columns:minmax(0,1fr)}
+  .work{grid-template-columns:repeat(2,minmax(0,1fr))}
+  section{padding-block:3.6rem}
+  .menu-btn{display:block}
+  nav{position:absolute;left:0;right:0;top:100%;background:var(--head-bg);border-bottom:1px solid var(--line);display:none}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:.4rem max(16px,env(safe-area-inset-left,0px)) .8rem}
+  nav li a{display:block;padding:.85rem 0;border-bottom:1px solid var(--line)}
+}
+@media (max-width:540px){
+  .g3,.g2{grid-template-columns:minmax(0,1fr)}
+  .work{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.8rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Great BTC home">
+      <img src="logo.png" alt="" width="44" height="44">
+      <span>GREAT BTC</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Portfolio</a></li>
+        <li><a href="#ventures">Ventures</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="open"><i></i>O.G GRAPHICS &middot; OPEN 24/7</span>
+        <h1>GREAT <span>BTC</span></h1>
+        <p class="tag">Creative Mind. Bold Vision. Lasting Impact.</p>
+        <p class="roles">Graphic Designer &nbsp;|&nbsp; Creative Entrepreneur &nbsp;|&nbsp; Student &nbsp;|&nbsp; Leader</p>
+        <p class="lede">I am Obaroene Great, a Nigerian creative who turns ideas into clear, attractive designs for people, businesses and organisations.</p>
+        <div class="cta">
+          <a class="btn fill" href="#contact">Start a project</a>
+          <a class="btn line" href="#services">See what I design</a>
+        </div>
+      </div>
+      <div class="emblem">
+        <img src="logo.png" alt="BTC Great World Creative Design logo with a gold crown and pen nib" width="640" height="640">
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <div class="head"><span class="eyebrow">About</span><h2>About Great BTC</h2></div>
+        <p>I am Obaroene Great, popularly known as Great BTC, a Nigerian creative, graphic designer, student and aspiring entrepreneur.</p>
+        <p>I am passionate about creativity, technology, leadership and entrepreneurship. Through my creative brand, O.G GRAPHICS, I turn ideas into attractive and meaningful visual designs that help individuals, businesses and organisations communicate their identity.</p>
+        <p>Beyond graphic design, I am interested in environmental management, innovation, youth development and community service. I believe in continuous learning, hard work, creativity and the courage to pursue great ideas.</p>
+        <p class="quote">Creative Ideas. Clear Impact.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Full name</dt><dd>Obaroene Great</dd></div>
+        <div><dt>Known as</dt><dd>Great BTC</dd></div>
+        <div><dt>Brand</dt><dd>O.G GRAPHICS</dd></div>
+        <div><dt>Values</dt><dd>Creativity &middot; Quality &middot; Impact</dd></div>
+        <div><dt>Colours</dt><dd>Emerald green and gold</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="head"><span class="eyebrow">O.G GRAPHICS</span><h2>Design that communicates clearly</h2><p>Modern, attractive and professional work for brands, events and people.</p></div>
+      <div class="grid g3">
+        <div class="cell"><span class="mk"></span><h3>Logo design</h3><p>A mark that makes a business easy to recognise and remember.</p></div>
+        <div class="cell"><span class="mk"></span><h3>Business branding</h3><p>Colours, type and layouts that give a business one consistent identity.</p></div>
+        <div class="cell"><span class="mk"></span><h3>Flyers and posters</h3><p>Promotional designs that put the message and the date where people see them.</p></div>
+        <div class="cell"><span class="mk"></span><h3>Birthday and invitations</h3><p>Celebration designs made to match the person and the occasion.</p></div>
+        <div class="cell"><span class="mk"></span><h3>Social media graphics</h3><p>Posts and promotions sized and styled for your pages.</p></div>
+        <div class="cell"><span class="mk"></span><h3>Church and event designs</h3><p>Programmes, banners and announcements for services and gatherings.</p></div>
+        <div class="cell"><span class="mk"></span><h3>Custom projects</h3><p>Have a different idea? Tell me what you need and I will design it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="head"><span class="eyebrow">Portfolio</span><h2>Work by category</h2><p>The kinds of designs I make for clients.</p></div>
+      <div class="work">
+        <div class="tile"><div class="thumb real contain light"><img src="ovine-logo.jpg" alt="Ovine Hotel logo with a gold crown over the letters O and H" width="640" height="964" loading="lazy"></div><h3>Ovine Hotel logo</h3><span>Hotel identity</span></div>
+        <div class="tile"><div class="thumb real"><img src="ovine-flyer.jpg" alt="Ovine Hotel 50 percent discount promotional flyer in black and gold" width="800" height="1000" loading="lazy"></div><h3>Ovine Hotel flyer</h3><span>Hotel promotion</span></div>
+        <div class="tile"><div class="thumb real"><img src="invitation.jpg" alt="Birthday invitation with pastel balloons, gifts and gold stars" width="736" height="981" loading="lazy"></div><h3>Birthday invitation</h3><span>Birthdays and ceremonies</span></div>
+        <div class="tile"><div class="thumb real contain"><img src="social.jpg" alt="Social media app icons for Facebook, Instagram, YouTube, X, TikTok and more on a phone screen" width="720" height="482" loading="lazy"></div><h3>Social media</h3><span>Posts and promotions</span></div>
+      </div>
+      <p class="note">More logos, flyers, invitations and social media designs are shared on request through the contact section.</p>
+    </div>
+  </section>
+
+  <section id="ventures">
+    <div class="wrap">
+      <div class="head"><span class="eyebrow">Ventures</span><h2>Brands and businesses</h2></div>
+      <div class="grid v3">
+        <div class="cell venture">
+          <span class="kicker">Creative studio</span>
+          <h3>O.G GRAPHICS</h3>
+          <p>Creative Ideas. Clear Impact. A graphic design brand for logos, branding, flyers, invitations and social media, open 24/7.</p>
+          <ul class="chips"><li>Creativity</li><li>Quality</li><li>Impact</li></ul>
+        </div>
+        <div class="cell venture">
+          <span class="kicker">Fashion and accessories</span>
+          <h3>Baby Adora Collection</h3>
+          <p>A fashion and accessories business offering female clothing, stylish bags and customised photo frames.</p>
+          <ul class="chips"><li>Female clothing</li><li>Stylish bags</li><li>Custom photo frames</li></ul>
+        </div>
+        <div class="cell venture">
+          <span class="kicker">Fashion design</span>
+          <h3>Praise Collections</h3>
+          <p>A fashion designer brand for Ankara, Senator wears and suits.</p>
+          <ul class="chips"><li>Ankara</li><li>Senator wears</li><li>Suits</li></ul>
+          <a class="btn fill fit" id="fitBtn" href="https://wa.me/2349076408541?text=Hello%2C%20I%20would%20like%20to%20book%20a%20fitting%20with%20Praise%20Collections." target="_blank" rel="noopener">Book a fitting on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="head"><span class="eyebrow">Projects and ideas</span><h2>Solving everyday problems</h2><p>Science, environment and design come together in the projects I explore.</p></div>
+      <div class="grid g2">
+        <div class="cell"><span class="mk"></span><h3>BioModel 3D</h3><p>A modular science teaching kit that helps students understand biomolecules through 3D models.</p></div>
+        <div class="cell"><span class="mk"></span><h3>Smart Waste Bin</h3><p>A product-design idea that addresses improper waste disposal.</p></div>
+        <div class="cell"><span class="mk"></span><h3>Environmental awareness</h3><p>Work addressing poor waste disposal around the school environment.</p></div>
+        <div class="cell"><span class="mk"></span><h3>Digital branding</h3><p>Business logos, promotional flyers and visual identity development.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap edu">
+      <div>
+        <div class="head"><span class="eyebrow">Education</span><h2>Learning in science and technology</h2></div>
+        <dl>
+          <div><dt>University</dt><dd>University of Delta (UNIDEL), Agbor</dd></div>
+          <div><dt>Faculty</dt><dd>Science</dd></div>
+          <div><dt>Department</dt><dd>Environmental Management and Toxicology</dd></div>
+        </dl>
+      </div>
+      <div>
+        <div class="head"><span class="eyebrow">Interests and values</span><h2>What drives me</h2></div>
+        <ul class="chips">
+          <li>Graphic design</li><li>Technology and innovation</li><li>Entrepreneurship</li><li>Education and self-development</li><li>Christian faith and service</li><li>Youth leadership</li><li>Environmental protection</li><li>Communication and teamwork</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact">
+      <div>
+        <div class="head"><span class="eyebrow">Contact</span><h2>Let us create something great</h2><p>Tell me what you need and send it straight to my WhatsApp or Gmail.</p></div>
+        <div class="links" id="links"></div>
+        <div class="socials" id="socials"></div>
+      </div>
+      <form id="enquiry" novalidate>
+        <label for="fname">Your name<input id="fname" autocomplete="name" placeholder="Your full name"></label>
+        <label for="fservice">What do you need?
+          <select id="fservice">
+            <option>Logo design</option><option>Business branding</option><option>Flyer or poster</option><option>Birthday or invitation design</option><option>Social media graphics</option><option>Church or event design</option><option>Custom project</option>
+          </select>
+        </label>
+        <label for="fmsg">Project details<textarea id="fmsg" placeholder="Describe the design, the date it is needed and any colours you like."></textarea></label>
+        <div class="btnrow">
+          <a class="btn fill" id="waBtn" href="#contact" target="_blank" rel="noopener">Send on WhatsApp</a>
+          <a class="btn line" id="mailBtn" href="#contact" target="_blank" rel="noopener">Send by Gmail</a>
+          <button type="submit" class="btn line">Copy enquiry</button>
+        </div>
+        <p class="status" id="status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span>&copy; 2026 Great BTC &middot; O.G GRAPHICS</span><span>Creative Ideas. Clear Impact.</span></div>
+</footer>
+
+<a class="chat-float" href="https://wa.me/2349076408541?text=Hello%20Great%20BTC%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener" aria-label="Chat with Great BTC on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.2A8.5 8.5 0 1 1 21 11.5z"/><path d="M9 9.5c.3 2.6 2.4 4.7 5 5l1.3-1.4-2-1-.8.7a3.7 3.7 0 0 1-1.7-1.7l.7-.8-1-2z" fill="currentColor" stroke="none"/></svg>
+  <span>Chat on WhatsApp</span>
+</a>
+
+<script>
+/* Add your real contact details here. Only filled values appear on the page. */
+var CONTACT = { whatsapp: "+2349076408541", email: "btcgreatcompany@gmail.com" };
+
+(function () {
+  var btn = document.getElementById("menuBtn"), nav = document.getElementById("nav");
+  btn.addEventListener("click", function () {
+    var open = nav.classList.toggle("open");
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  nav.addEventListener("click", function (e) {
+    if (e.target.tagName === "A") { nav.classList.remove("open"); btn.setAttribute("aria-expanded", "false"); }
+  });
+
+  var links = document.getElementById("links");
+  function add(label, text, href) {
+    var el = document.createElement(href ? "a" : "p");
+    if (href) { el.href = href; el.target = "_blank"; el.rel = "noopener"; }
+    el.textContent = label + ": " + text;
+    links.appendChild(el);
+  }
+  if (CONTACT.whatsapp) add("WhatsApp", CONTACT.whatsapp, "https://wa.me/" + CONTACT.whatsapp.replace(/\D/g, ""));
+  if (CONTACT.email) add("Email", CONTACT.email, "mailto:" + CONTACT.email);
+  add("Hours", "O.G GRAPHICS is open 24/7");
+
+  var soc = document.getElementById("socials");
+  function chip(label, text, href) {
+    var el = document.createElement(href ? "a" : "span");
+    if (href) { el.href = href; el.target = "_blank"; el.rel = "noopener"; }
+    el.textContent = label + ": " + text;
+    soc.appendChild(el);
+  }
+  chip("Facebook", "Great meme", "https://www.facebook.com/search/top?q=Great%20meme");
+  chip("TikTok", "@the_vlog_guy0", "https://www.tiktok.com/@the_vlog_guy0");
+  chip("X (Twitter)", "Greatmeme77", "https://x.com/Greatmeme77");
+
+  var form = document.getElementById("enquiry"), status = document.getElementById("status");
+  var waBtn = document.getElementById("waBtn"), mailBtn = document.getElementById("mailBtn");
+  function compose() {
+    var name = document.getElementById("fname").value.trim();
+    var svc = document.getElementById("fservice").value;
+    var msg = document.getElementById("fmsg").value.trim();
+    if (!name || !msg) return null;
+    return "Hello Great BTC, my name is " + name + ". I need: " + svc + ".\n\n" + msg;
+  }
+  function refresh() {
+    var t = compose() || "Hello Great BTC, I would like to make an enquiry.";
+    waBtn.href = "https://wa.me/" + CONTACT.whatsapp.replace(/\D/g, "") + "?text=" + encodeURIComponent(t);
+    mailBtn.href = "mailto:" + CONTACT.email + "?subject=" + encodeURIComponent("Design enquiry") + "&body=" + encodeURIComponent(t);
+  }
+  form.addEventListener("input", refresh);
+  refresh();
+  [waBtn, mailBtn].forEach(function (b) {
+    b.addEventListener("click", function (e) {
+      if (!compose()) { e.preventDefault(); status.textContent = "Add your name and project details first."; }
+      else { status.textContent = "If nothing opens, use the Copy enquiry button and paste it to " + (b === waBtn ? CONTACT.whatsapp : CONTACT.email) + "."; }
+    });
+  });
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var text = compose();
+    if (!text) { status.textContent = "Add your name and project details first."; return; }
+    function fallback() {
+      var ta = document.getElementById("fmsg"); ta.value = text; ta.focus(); ta.select();
+      status.textContent = "Press copy on your device to copy the selected enquiry.";
+    }
+    try {
+      navigator.clipboard.writeText(text).then(function () {
+        status.textContent = "Enquiry copied. Paste it into WhatsApp, email or a message to me.";
+      }, fallback);
+    } catch (err) { fallback(); }
+  });
+})();
+</script>
+</body>
+</html>
